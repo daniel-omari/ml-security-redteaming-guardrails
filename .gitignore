@@ -1,0 +1,15 @@
+# Build artifacts
+bin/
+obj/
+build/
+dist/
+
+# IDE / editor files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Project specific excludes
+SCC.353 Secure AI Coursework.pdf
+full_skeleton_backup/
