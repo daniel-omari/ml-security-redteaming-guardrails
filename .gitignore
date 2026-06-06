@@ -11,5 +11,4 @@ dist/
 *.suo
 
 # Project specific excludes
-SCC.353 Secure AI Coursework.pdf
-full_skeleton_backup/
+.DS_Store
