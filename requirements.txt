@@ -1,0 +1,8 @@
+numpy>=2.0
+matplotlib>=3.9
+scikit-learn>=1.5
+torch>=2.6
+transformers>=4.57
+pandas>=2.2
+pyarrow>=17
+huggingface-hub>=0.34

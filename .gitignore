@@ -1,14 +1,12 @@
-# Build artifacts
-bin/
-obj/
-build/
-dist/
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
 
-# IDE / editor files
+# Editors
 .vs/
 .vscode/
-*.user
-*.suo
-
-# Project specific excludes
+.idea/
 .DS_Store
